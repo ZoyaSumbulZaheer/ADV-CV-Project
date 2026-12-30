@@ -1,7 +1,0 @@
-__pycache__/
-*.pyc
-.venv/
-data/
-outputs/
-*.pt
-evaluation_predictions.csv
