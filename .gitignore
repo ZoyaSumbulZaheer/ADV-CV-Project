@@ -1,0 +1,48 @@
+
+# Virtual environments
+.venv/
+.venv311/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Datasets
+data/
+Celeb-DF-v2Celeb-DF-v2/
+Celeb-DF-v2Celeb-DF-v2.zip
+
+# Generated experimental outputs
+outputs_*/
+outputs/
+runs/
+logs/
+lightning_logs/
+
+# Model checkpoints and weights
+weights/
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+
+# Large archives
+Claude_Report_Verification.zip
+New folder.zip
+
+# Temporary files
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+
+# Credentials
+.env
+.env.*
+!.env.example
+
+# IDE settings
+.vscode/
+.idea/

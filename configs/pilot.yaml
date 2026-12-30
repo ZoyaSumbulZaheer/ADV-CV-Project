@@ -1,0 +1,38 @@
+seed: 42
+device: "cuda"
+data_root: "data/pilot_processed"
+output_dir: "outputs_pilot"
+image_size: 256
+batch_size: 4
+num_workers: 0
+pin_memory: true
+imagenet_weights: "weights/resnet34_imagenet1k_v1.pth"
+
+baseline:
+  epochs: 1
+  lr: 0.0001
+  weight_decay: 0.0001
+
+training:
+  epochs: 1
+  lr: 0.0001
+  weight_decay: 0.0001
+  grad_clip: 5.0
+  save_every: 1
+
+freqdebias:
+  tau: 4.0
+  eta: 0.5
+  delta: 0.1
+  mu: 1.0
+  rho: 0.1
+  clusters_k: 8
+  hard_clusters_t: 3
+  confidence_lambda: 0.5
+  xi_min: 0.0
+  xi_max: 1.0
+  radial_bins: 4
+  angular_bins: 8
+  amplitude_noise_std: 0.05
+  max_synthetic_per_batch: 4
+  vmf_dim: 256
